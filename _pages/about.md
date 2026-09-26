@@ -16,7 +16,7 @@ redirect_from:
 <section class="home-section home-news">
   <h2 class="home-section__title">News</h2>
   <div class="news-list">
-    <div class="news-item news-item--featured"><time>2026.09.24</time><p>Our <a href="https://arxiv.org/abs/2605.15399">Breakeven paper</a> was accepted to NeurIPS 2026 as an <strong>oral presentation</strong> (Top 0.36%).</p></div>
+    <div class="news-item news-item--featured"><time>2026.09.24</time><p>Our <a href="https://arxiv.org/abs/2605.15399">Breakeven paper</a> was accepted to NeurIPS 2026 as an <strong>oral presentation</strong> ! </p></div>
     <div class="news-item"><time>2026.06.30</time><p>Read the <a href="https://www.mixtureofexperts.co/p/the-breakeven-point-rethinking-ai">Mixture of Experts interview</a> about our Breakeven paper.</p></div>
     <div class="news-item"><time>2025.09.03</time><p>Started my Ph.D. at <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>.</p></div>
     <div class="news-item"><time>2025.01.22</time><p>Our <a href="https://arxiv.org/abs/2503.01048">personalization paper</a> was accepted to NAACL 2025 Findings.</p></div>
