@@ -47,7 +47,7 @@ redirect_from:
           <a href="https://arxiv.org/abs/2605.15399">Paper</a>
           <a href="https://github.com/yijingz02/breakeven_complexity">Code</a>
           <a href="https://huggingface.co/datasets/yijingz/breakeven_complexity">Dataset</a>
-          <a href="https://www.mixtureofexperts.co/p/the-breakeven-point-rethinking-ai">Interview</a>
+          <a href="https://www.mixtureofexperts.co/p/the-breakeven-point-rethinking-ai">Interview Blog</a>
         </div>
       </div>
     </article>
