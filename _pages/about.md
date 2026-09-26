@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <div class="home-intro">
-  <p>I am a Ph.D. student in Computer Science at <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>, supervised by Prof. <a href="https://pages.cs.wisc.edu/~khodak/index.html">Misha Khodak</a>. I work on the foundations and applications of machine learning, with a recent focus on scaling laws and methods for AI for scientific computing.</p>
+  <p>I am a Ph.D. student in Computer Science at <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>, supervised by Prof. <a href="https://pages.cs.wisc.edu/~khodak/index.html">Misha Khodak</a>. I work on the foundations and applications of machine learning, with a recent focus on AI for scientific computing. I am broadly interested in incorporating AI tools to physics simulations and building reliable and efficient ML surrogate models. </p>
   <p>Previously, I completed my B.S. in Computer Science at UW–Madison, where I had the honor of working with Prof. <a href="https://pages.cs.wisc.edu/~fredsala/">Fred Sala</a> and Dr. <a href="https://pedro-morgado.github.io/">Pedro Morgado</a>.</p>
 </div>
 
