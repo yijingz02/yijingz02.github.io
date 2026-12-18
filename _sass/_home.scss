@@ -338,6 +338,9 @@
 }
 
 .home-info-card--reviewer {
+  // Give the journal and its co-review note room before wrapping.
+  grid-template-columns: clamp(1rem, calc(100% - 15rem), 68px) minmax(0, 1fr);
+
   > div {
     container-type: inline-size;
   }
@@ -345,7 +348,7 @@
   dl {
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
-    column-gap: 0.55rem;
+    column-gap: 0.4rem;
     margin: 0;
     color: #475467;
   }
@@ -360,7 +363,13 @@
     color: var(--home-muted);
   }
 
-  @container (max-width: 16rem) {
+  dd small {
+    display: inline;
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+
+  @container (max-width: 19.25rem) {
     dl {
       display: block;
     }
@@ -392,5 +401,9 @@
       width: 46px;
       max-height: 46px;
     }
+  }
+
+  .home-info-card--reviewer {
+    grid-template-columns: clamp(1rem, calc(100% - 15rem), 50px) minmax(0, 1fr);
   }
 }

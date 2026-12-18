@@ -111,7 +111,7 @@ redirect_from:
           <dt>Conferences</dt>
           <dd>ICML&nbsp;2026 · NeurIPS&nbsp;2026</dd>
           <dt>Journal</dt>
-          <dd>Nature Machine Intelligence</dd>
+          <dd>Nature Machine Intelligence <small>(co-review)</small></dd>
         </dl>
       </div>
     </article>
