@@ -103,6 +103,18 @@ redirect_from:
 <section class="home-section">
   <h2 class="home-section__title">Experience &amp; Service</h2>
   <div class="home-card-grid">
+    <article class="home-info-card home-info-card--compact home-info-card--reviewer">
+      <i class="home-info-card__icon fa-solid fa-file-pen" aria-hidden="true"></i>
+      <div>
+        <h3>Reviewer</h3>
+        <dl>
+          <dt>Conferences</dt>
+          <dd>ICML&nbsp;2026 · NeurIPS&nbsp;2026</dd>
+          <dt>Journal</dt>
+          <dd>Nature Machine Intelligence</dd>
+        </dl>
+      </div>
+    </article>
     <article class="home-info-card home-info-card--compact">
       <img src="{{ '/images/UWM.png' | relative_url }}" alt="University of Wisconsin–Madison logo">
       <div><h3>Teaching Assistant</h3><p>CS 220 · UW–Madison</p><time>Sep 2025 – Dec 2025</time></div>
@@ -113,7 +125,7 @@ redirect_from:
     </article>
     <article class="home-info-card home-info-card--compact">
       <img src="{{ '/images/UWM.png' | relative_url }}" alt="University of Wisconsin–Madison logo">
-      <div><h3>CS 400 Peer Mentor</h3><p>UW–Madison</p><time>Jan 2022 – May 2024</time></div>
+      <div><h3>Peer Mentor</h3><p>UW–Madison</p><time>Jan 2022 – May 2024</time></div>
     </article>
     <article class="home-info-card home-info-card--compact">
       <img src="{{ '/images/UWM.png' | relative_url }}" alt="University of Wisconsin–Madison logo">
